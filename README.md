@@ -13,3 +13,5 @@ Download the ZIP, extract it, and open `index.html` in a recent browser. Keep th
 - Choose a pair, pick a charity, and place a demo order.
 
 The viewer uses the bundled Three.js library. See [its license](https://github.com/okanaganroam/birds-nest/blob/preview/three-LICENSE.txt).
+
+![The Swallow boxer briefs](swallow-product.png)

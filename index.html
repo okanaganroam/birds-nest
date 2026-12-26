@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>birds nest • Everyday boxer briefs with The Nest</title>
+<link rel="icon" href="bird.svg">
+<link rel="stylesheet" href="store.css">
+<script src="store.js" defer></script>
+<script src="three.min.js" defer></script>
+<script src="nest-print.js" defer></script>
+<script src="nest-light.js" defer></script>
+<script src="nest-3d.js" defer></script>
+</head>
+<body>
+<header><a class="logo" href="#"><img src="bird.svg" alt="">birds nest</a><nav><a href="#shop">Shop briefs</a><a href="#nest">Inside The Nest</a><a href="#mission">Our mission</a><button onclick="guide.showModal()">Size guide</button></nav><button class="bag" id="bag"><svg width="21" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h16l2 16H2zM8 11V6a4 4 0 0 1 8 0v5"/></svg> Bag <b id="count">0</b></button></header>
+
+<main>
+  <div class="copy">
+    <div class="label">Men’s everyday boxer briefs</div>
+    <h1>Give your<br>bird a <em>nest.</em></h1>
+    <p>Meet <strong>The Nest</strong>, a soft pocket that cradles your bird and both eggs, keeping them separate from your thighs.</p>
+    <div class="actions"><a class="cta" href="#shop">Shop briefs <span>→</span></a><a class="link" href="#nest">See inside The Nest ↓</a></div>
+  </div>
+  <img class="product" src="swallow-product.png" width="1254" height="1254" style="height:auto" fetchpriority="high" alt="The Swallow boxer briefs in forest green with cream swallows and leafy sprigs">
+</main>
+<ol class="steps" aria-label="How it works">
+  <li><b>1</b>Choose your nest</li>
+  <li><b>2</b>Choose your charity</li>
+  <li><b>3</b>Place your order</li>
+</ol>
+<section id="nest" aria-labelledby="inside">
+  <div class="intro">
+    <div class="label">360° view &nbsp; / &nbsp; Concept render</div>
+    <h2 id="inside">Inside <em>The Nest</em></h2>
+    <p>Your bird and both eggs fit in one soft pocket. A layer of mesh on each side keeps them separate from your inner thighs.</p>
+  </div>
+  <figure class="diagram" aria-label="Inside The Swallow">
+    <div class="view-switch" hidden>
+      <button id="front" aria-pressed="false">Front</button>
+      <button id="three" aria-pressed="true">Inside</button>
+      <button id="photo" aria-pressed="false">Close-up</button>
+    </div>
+    <div class="stage">
+    <canvas id="nest-view" hidden tabindex="0" role="slider" aria-label="Rotate The Nest. Left and right arrows turn, up and down tilt, Home resets." aria-valuemin="0" aria-valuemax="359" aria-valuenow="0"></canvas>
+    <img src="nest-pocket.png" width="1254" height="1254" alt="Inside The Swallow, two speckled eggs peek out of a single soft mesh pocket with orange trim around its opening.">
+    <button class="pin" style="--x:49%;--y:33%" aria-label="1. One soft opening" aria-pressed="true">1</button>
+    <button class="pin" style="--x:63%;--y:44%" aria-label="2. Soft side panels" aria-pressed="false">2</button>
+    <span class="base-line" aria-hidden="true"></span>
+    <button class="pin" style="--x:74%;--y:62%" aria-label="3. A curved base" aria-pressed="false">3</button>
+    </div>
+    <div class="scene-controls" hidden>
+      <button id="left" aria-label="Rotate left">←</button>
+      <button id="spin" aria-pressed="false">▶ Spin</button>
+      <button id="right" aria-label="Rotate right">→</button>
+      <button id="reset">↺ Reset</button>
+    </div>
+  </figure>
+  <div class="features" aria-live="polite">
+    <button class="explain" aria-pressed="true">
+      <span class="index">1</span>
+      <span><strong>One soft opening</strong><span class="desc">The orange trim follows the opening. Your bird and both eggs settle together inside.</span></span>
+    </button>
+    <button class="explain" aria-pressed="false">
+      <span class="index">2</span>
+      <span><strong>Soft side panels</strong><span class="desc">Fine mesh runs down both sides, placing a soft layer between you and each inner thigh.</span></span>
+    </button>
+    <button class="explain" aria-pressed="false">
+      <span class="index">3</span>
+      <span><strong>A curved base</strong><span class="desc">The mesh wraps underneath and rises in front, forming a pocket that cups both eggs.</span></span>
+    </button>
+  </div>
+</section>
+<section id="shop" aria-labelledby="choose">
+  <div>
+    <div class="label">Step 1 of 3 &nbsp; / &nbsp; Boxer briefs</div>
+    <h2 id="choose">Choose your nest</h2>
+    <div class="row"><strong id="productName" aria-live="polite">The Swallow</strong><b>$34 CAD</b></div>
+    <p id="fabric"></p>
+    <div class="styles" role="group" aria-label="Choose a style"></div>
+    <div class="row"><strong>Choose a size</strong><button class="link" onclick="guide.showModal()">Size guide</button></div>
+    <div id="sizes" class="sizes" role="group" aria-label="Size"></div>
+    <span id="msg" role="status"></span>
+    <button class="cta full" id="add">Add to bag &amp; choose charity <span>→</span></button>
+    <small>Our plan is to give $1 per order to the charity you pick. No extra charge.</small>
+    <details>
+      <summary>Fit &amp; fabric</summary>
+      <p>Proposed fit for sizes S–XXL: a close cut through the seat and thighs, a 6-inch inseam, flat seams and a wide waistband. The Raven adds a side fly.</p>
+      <p>Target fabric: 95% viscose and 5% elastane with a contoured lining and a soft mesh pocket. Final measurements and materials depend on sample testing.</p>
+    </details>
+  </div>
+  <img id="model" src="swallow-product.png" width="1254" height="1254" alt="The Swallow">
+</section>
+<section id="mission">
+  <div><div class="label">Our mission</div><h2>For the birds.<br><em>And the guys.</em></h2></div>
+  <div>
+    <p>Our plan is to give $1 from every order to a charity you choose. Pick a cause close to home or help protect birds around the world.</p>
+    <dl class="causes">
+      <dt>Prostate cancer research</dt>
+      <dd><a class="link" href="https://prostatecanada.ca/grants-awards/grants" target="_blank" rel="noopener">Prostate Cancer Foundation Canada</a></dd>
+      <dt>Men’s mental health</dt>
+      <dd><a class="link" href="https://headsupguys.org/about-us/" target="_blank" rel="noopener">HeadsUpGuys</a></dd>
+      <dt>Bird rescue &amp; conservation</dt>
+      <dd><a class="link" href="https://www.birdscanada.org/giving-faq" target="_blank" rel="noopener">Birds Canada</a>, <a class="link" href="https://www.owlrehab.org/about-owl/" target="_blank" rel="noopener">OWL Rehab</a> and <a class="link" href="https://parrots.org/about-wpt/charity-information/" target="_blank" rel="noopener">Canadian World Parrot Trust</a></dd>
+    </dl>
+    <small>These are example charities for the preview. No partnerships have been confirmed and no donations are made here.</small>
+  </div>
+</section>
+<footer><a class="logo" href="#"><img src="bird.svg" alt="">birds nest</a>Store preview · Sample pricing and sizing</footer>
+<dialog id="guide"><div class="row"><h3>Size guide</h3><button class="close" aria-label="Close" onclick="guide.close()">×</button></div><p>Measure around your waist where your waistband sits. Between sizes? Go up for a roomier fit.</p>S　28–30 in<br><br>M　31–33 in<br><br>L　34–36 in<br><br>XL　37–40 in<br><br>XXL　41–44 in<small>Provisional measurements</small></dialog>
+
+<dialog id="cart" aria-labelledby="head">
+  <div class="row"><span class="label" id="stage"></span><button class="close" aria-label="Close" onclick="cart.close()">×</button></div>
+  <h3 id="head" tabindex="-1"></h3>
+  <div id="empty" hidden><p>Your bag is empty.</p><button class="cta full more">Choose your nest</button></div>
+  <div id="pick" hidden>
+    <div id="items"></div>
+    <div class="row subtotal"><button class="link more">Add another pair</button><b id="total" aria-live="polite"></b></div>
+    <p>Where should our <b>$1</b> go? It comes from the order total, at no extra cost to you.</p>
+    <div id="choices" role="radiogroup" aria-label="Example charities">
+      <div class="cause-title">Men’s health</div>
+      <label class="choice"><input type="radio" name="charity" value="Prostate Cancer Foundation Canada"><span><b>Prostate Cancer Foundation Canada</b><small>Funds prostate cancer research.</small></span></label>
+      <label class="choice"><input type="radio" name="charity" value="HeadsUpGuys"><span><b>HeadsUpGuys</b><small>Offers free mental health resources for men.</small></span></label>
+      <div class="cause-title">Bird rescue &amp; conservation</div>
+      <label class="choice"><input type="radio" name="charity" value="Birds Canada"><span><b>Birds Canada</b><small>Protect wild birds and their habitats across Canada.</small></span></label>
+      <label class="choice"><input type="radio" name="charity" value="OWL Rehab"><span><b>OWL Rehab</b><small>Help injured owls, eagles and other birds of prey in BC.</small></span></label>
+      <label class="choice"><input type="radio" name="charity" value="Canadian World Parrot Trust"><span><b>Canadian World Parrot Trust</b><small>Protect wild parrots and their habitats around the world.</small></span></label>
+    </div>
+    <button id="review" class="cta full" disabled>Review order →</button>
+    <small>Demo only. These are example recipients. No payments or donations will be made.</small>
+  </div>
+  <div id="summary" hidden>
+    <div id="orderLines"></div>
+    <div class="row subtotal"><button class="link" id="edit">Edit bag or charity</button><b id="orderTotal"></b></div>
+    <div class="gift">Your charity<br><b id="recipient"></b><br>$1 CAD included in the total.</div>
+    <small>This is a demo. No payment, shipment or donation will take place.</small>
+    <button class="cta full" id="place">Place demo order</button>
+  </div>
+  <div id="done" hidden>
+    <img src="bird.svg" alt="">
+    <p id="receipt"></p>
+    <small>This was a preview. No money changed hands and no order was sent.</small>
+    <button class="cta full more">Back to the shop</button>
+  </div>
+</dialog>
+</body></html>
