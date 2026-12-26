@@ -1,0 +1,18 @@
+# Keep local exports, recordings and working files out of the preview.
+*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/store.js
+!/store.css
+!/bird.svg
+!/swallow-product.png
+!/kingfisher.png
+!/raven.png
+!/nest-pocket.png
+!/nest-3d.js
+!/nest-print.js
+!/nest-light.js
+!/three.min.js
+!/three-LICENSE.txt
